@@ -55,10 +55,6 @@
     "title": "Не удалось назначить роль пользователя",
     "description": ""
   },
-  "POST/venue": {
-    "title": "Не удалось создать место",
-    "description": ""
-  },
   "PATCH/city": {
     "title": "Не удалось обновить город",
     "description": ""

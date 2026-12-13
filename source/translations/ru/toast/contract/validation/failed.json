@@ -51,10 +51,6 @@
     "title": "<title>",
     "description": "<description>"
   },
-  "POST/venue": {
-    "title": "<title>",
-    "description": "<description>"
-  },
   "PATCH/city": {
     "title": "<title>",
     "description": "<description>"
