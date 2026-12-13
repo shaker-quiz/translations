@@ -47,10 +47,6 @@
     "title": "Роль пользователя назначена!",
     "description": ""
   },
-  "POST/venue": {
-    "title": "Место создано!",
-    "description": ""
-  },
   "PATCH/city": {
     "title": "Город обновлён!",
     "description": ""
